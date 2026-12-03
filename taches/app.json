@@ -1,0 +1,27 @@
+{
+  "app_id": "dev.rigel.taches",
+  "name": "Scheduled Tasks",
+  "creator": "Rigel",
+  "create_time": "2026-12-02",
+  "version": "0.1.0",
+  "desc": "Runs Mac commands at set times, from the KVM. Optional Sunday maintenance: macOS and Homebrew update check at 04:00.",
+  "category": "tools",
+  "env": {
+    "TACHES": {
+      "label": "Tasks (JSON)",
+      "description": "[{\"name\": \"cleanup\", \"time\": \"03:30\", \"days\": [0,1,2,3,4,5,6], \"command\": \"...\"}]. Days: 0 is Monday.",
+      "default": "[]"
+    },
+    "MAINTENANCE": {
+      "label": "Sunday maintenance (1 = on)",
+      "description": "Every Sunday at 04:00: softwareupdate --list, brew update and brew outdated. Nothing is installed.",
+      "default": "0"
+    }
+  },
+  "rigel": {
+    "min_rigel": "0.3.0",
+    "types": ["service", "ecran"],
+    "permissions": ["mac_ssh"],
+    "service": "service.py"
+  }
+}

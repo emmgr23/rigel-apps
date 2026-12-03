@@ -1,0 +1,15 @@
+{
+  "script": "outils.py",
+  "tools": [
+    {
+      "name": "chercher",
+      "description": "Check whether the keychain of the Mac connected by USB has an item for a service (app or website), and list its account names. Never returns a password.",
+      "inputSchema": {"type": "object", "properties": {"service": {"type": "string", "maxLength": 100}, "account": {"type": "string", "maxLength": 100}}, "required": ["service"], "additionalProperties": false}
+    },
+    {
+      "name": "mot_de_passe",
+      "description": "Read one password from the keychain of the Mac connected by USB. The person at the KVM must touch Allow on its screen within 30 seconds, otherwise the request is denied. Ask only when the user asked for it.",
+      "inputSchema": {"type": "object", "properties": {"service": {"type": "string", "maxLength": 100}, "account": {"type": "string", "maxLength": 100}}, "required": ["service"], "additionalProperties": false}
+    }
+  ]
+}

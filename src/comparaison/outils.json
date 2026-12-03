@@ -1,0 +1,20 @@
+{
+  "script": "outils.py",
+  "tools": [
+    {
+      "name": "save_reference",
+      "description": "Save the current Mac screen as a reference shot under a name (a-z, 0-9, _ and -, 32 at most).",
+      "inputSchema": {"type": "object", "properties": {"name": {"type": "string", "maxLength": 32}}, "required": ["name"], "additionalProperties": false}
+    },
+    {
+      "name": "compare",
+      "description": "Compare the current Mac screen with a saved reference. Returns the percentage of the screen that changed and up to 8 changed regions in percent of the screen (x, y, width, height), largest first.",
+      "inputSchema": {"type": "object", "properties": {"name": {"type": "string", "maxLength": 32}}, "required": ["name"], "additionalProperties": false}
+    },
+    {
+      "name": "list_references",
+      "description": "List the saved reference names.",
+      "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false}
+    }
+  ]
+}

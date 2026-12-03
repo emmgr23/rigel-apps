@@ -1,0 +1,15 @@
+{
+  "app_id": "dev.rigel.diagnostic",
+  "name": "Diagnostic",
+  "creator": "Rigel",
+  "create_time": "2026-12-02",
+  "version": "0.1.0",
+  "desc": "Checks network, internet, video input, USB link, the computer on the cable and storage, one line each.",
+  "category": "tools",
+  "rigel": {
+    "min_rigel": "0.3.0",
+    "types": ["ecran", "outils_ia"],
+    "permissions": [],
+    "outils_ia": "outils.json"
+  }
+}

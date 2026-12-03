@@ -1,0 +1,22 @@
+{
+  "app_id": "dev.rigel.recettes",
+  "name": "Recipes",
+  "creator": "Rigel",
+  "create_time": "2026-12-02",
+  "version": "0.1.0",
+  "desc": "Named sequences of Mac commands the AI can list and run: updates check, backup status, network check. Add your own in the settings.",
+  "category": "tools",
+  "env": {
+    "RECETTES": {
+      "label": "Extra recipes (JSON)",
+      "description": "{\"name\": [\"command 1\", \"command 2\"]}. Commands run on the Mac in order; a failing command stops the recipe.",
+      "default": "{}"
+    }
+  },
+  "rigel": {
+    "min_rigel": "0.3.0",
+    "types": ["ecran", "outils_ia"],
+    "permissions": ["mac_ssh"],
+    "outils_ia": "outils.json"
+  }
+}

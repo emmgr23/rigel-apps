@@ -1,0 +1,16 @@
+{
+  "app_id": "dev.rigel.etat_boitier",
+  "name": "Device Status",
+  "creator": "Rigel",
+  "create_time": "2026-12-02",
+  "version": "0.1.0",
+  "desc": "Temperature, processor, memory, storage, address and uptime of the KVM, on the screen, on a web page and for the AI.",
+  "category": "tools",
+  "rigel": {
+    "min_rigel": "0.3.0",
+    "types": ["ecran", "outils_ia", "web"],
+    "permissions": [],
+    "outils_ia": "outils.json",
+    "web": "web"
+  }
+}

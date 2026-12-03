@@ -1,0 +1,16 @@
+{
+  "app_id": "dev.rigel.fichiers",
+  "name": "Mac Files",
+  "creator": "Rigel",
+  "create_time": "2026-12-02",
+  "version": "0.1.0",
+  "desc": "Browse folders, read text files and search by name on the Mac on the cable, from a web page or by the AI. Read only.",
+  "category": "tools",
+  "rigel": {
+    "min_rigel": "0.3.0",
+    "types": ["ecran", "outils_ia", "web"],
+    "permissions": ["mac_ssh"],
+    "outils_ia": "outils.json",
+    "web": "web"
+  }
+}

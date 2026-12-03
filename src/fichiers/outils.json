@@ -1,0 +1,20 @@
+{
+  "script": "outils.py",
+  "tools": [
+    {
+      "name": "lister",
+      "description": "List a folder on the Mac connected by USB (name, type, size, modification time). Path may start with ~ for the user's home. Read only.",
+      "inputSchema": {"type": "object", "properties": {"path": {"type": "string", "maxLength": 1024}}, "additionalProperties": false}
+    },
+    {
+      "name": "lire",
+      "description": "Read a text file on the Mac connected by USB (first 256 KB). Binary files are reported, not returned.",
+      "inputSchema": {"type": "object", "properties": {"path": {"type": "string", "maxLength": 1024}}, "required": ["path"], "additionalProperties": false}
+    },
+    {
+      "name": "chercher",
+      "description": "Find files by name with Spotlight on the Mac connected by USB, inside a folder (home by default). 50 results at most.",
+      "inputSchema": {"type": "object", "properties": {"name": {"type": "string", "maxLength": 100}, "folder": {"type": "string", "maxLength": 1024}}, "required": ["name"], "additionalProperties": false}
+    }
+  ]
+}

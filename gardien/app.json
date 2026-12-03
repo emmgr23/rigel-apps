@@ -1,0 +1,21 @@
+{
+  "app_id": "dev.rigel.gardien",
+  "name": "Mac Watch",
+  "creator": "Rigel",
+  "create_time": "2026-12-02",
+  "version": "0.1.0",
+  "desc": "Watches the Mac on the cable every minute: unreachable, restarted, low battery. Each change goes to the KVM log.",
+  "category": "tools",
+  "env": {
+    "BATTERIE_MIN": {
+      "label": "Low battery alert (%)",
+      "default": "15"
+    }
+  },
+  "rigel": {
+    "min_rigel": "0.3.0",
+    "types": ["service", "ecran"],
+    "permissions": ["mac_ssh"],
+    "service": "service.py"
+  }
+}

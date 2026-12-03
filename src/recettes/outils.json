@@ -1,0 +1,15 @@
+{
+  "script": "outils.py",
+  "tools": [
+    {
+      "name": "lister",
+      "description": "List the recipes available on the KVM: named sequences of shell commands for the Mac connected by USB.",
+      "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false}
+    },
+    {
+      "name": "lancer",
+      "description": "Run one recipe on the Mac connected by USB and return each command with its exit code and output. Stops at the first failing command. Built-in recipes only read: updates, backup, network, disk.",
+      "inputSchema": {"type": "object", "properties": {"name": {"type": "string", "pattern": "^[a-z0-9_-]{1,32}$"}}, "required": ["name"], "additionalProperties": false}
+    }
+  ]
+}

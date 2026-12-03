@@ -1,0 +1,15 @@
+{
+  "app_id": "dev.rigel.qr_code",
+  "name": "QR Code",
+  "creator": "Rigel",
+  "create_time": "2026-12-02",
+  "version": "0.1.0",
+  "desc": "Shows a QR code on the KVM screen to scan with a phone: text sent by the AI, or the Mac clipboard.",
+  "category": "tools",
+  "rigel": {
+    "min_rigel": "0.3.0",
+    "types": ["ecran", "outils_ia"],
+    "permissions": ["mac_ssh"],
+    "outils_ia": "outils.json"
+  }
+}

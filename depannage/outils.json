@@ -1,0 +1,25 @@
+{
+  "script": "outils.py",
+  "tools": [
+    {
+      "name": "sante",
+      "description": "Health summary of the Mac connected by USB: macOS version, uptime and load, free disk, memory pressure, battery, thermal warnings.",
+      "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false}
+    },
+    {
+      "name": "processus",
+      "description": "Heaviest processes on the Mac connected by USB, sorted by processor or memory.",
+      "inputSchema": {"type": "object", "properties": {"sort": {"type": "string", "enum": ["cpu", "mem"]}, "count": {"type": "integer", "minimum": 1, "maximum": 20}}, "additionalProperties": false}
+    },
+    {
+      "name": "erreurs",
+      "description": "Errors and faults from the macOS unified log over the last minutes (1 to 60), optionally filtered by a process name or word. Last 150 lines.",
+      "inputSchema": {"type": "object", "properties": {"minutes": {"type": "integer", "minimum": 1, "maximum": 60}, "filter": {"type": "string", "maxLength": 40}}, "additionalProperties": false}
+    },
+    {
+      "name": "rapports",
+      "description": "Most recent crash, hang and kernel panic report file names on the Mac connected by USB.",
+      "inputSchema": {"type": "object", "properties": {"count": {"type": "integer", "minimum": 1, "maximum": 30}}, "additionalProperties": false}
+    }
+  ]
+}

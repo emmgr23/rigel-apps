@@ -1,0 +1,15 @@
+{
+  "app_id": "dev.rigel.comparaison",
+  "name": "Screen Compare",
+  "creator": "Rigel",
+  "create_time": "2026-12-02",
+  "version": "0.1.0",
+  "desc": "Saves reference shots of the Mac screen and shows which areas changed since. The AI can use it as a visual test of your apps.",
+  "category": "tools",
+  "rigel": {
+    "min_rigel": "0.3.0",
+    "types": ["ecran", "outils_ia"],
+    "permissions": ["ecran_mac"],
+    "outils_ia": "outils.json"
+  }
+}

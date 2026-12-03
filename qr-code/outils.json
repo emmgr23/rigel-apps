@@ -1,0 +1,10 @@
+{
+  "script": "outils.py",
+  "tools": [
+    {
+      "name": "afficher",
+      "description": "Show text as a QR code on the KVM screen so the user can scan it with a phone (a link, a Wi-Fi password, a code). 213 bytes at most. Opens the QR Code app on the screen.",
+      "inputSchema": {"type": "object", "properties": {"text": {"type": "string", "maxLength": 213}}, "required": ["text"], "additionalProperties": false}
+    }
+  ]
+}

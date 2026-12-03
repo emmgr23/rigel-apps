@@ -1,0 +1,10 @@
+{
+  "script": "outils.py",
+  "tools": [
+    {
+      "name": "verifier",
+      "description": "Run the KVM self-check: network address, router, DNS, internet, HDMI video input, USB link to the computer, computer seen on the USB network, free storage. Each item has ok and a detail.",
+      "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false}
+    }
+  ]
+}

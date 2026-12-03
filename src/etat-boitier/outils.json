@@ -1,0 +1,10 @@
+{
+  "script": "outils.py",
+  "tools": [
+    {
+      "name": "etat",
+      "description": "Health of the KVM device itself: temperature in Celsius, processor load in percent, memory and storage use, IP address and uptime.",
+      "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false}
+    }
+  ]
+}

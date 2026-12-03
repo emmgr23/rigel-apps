@@ -1,0 +1,15 @@
+{
+  "script": "outils.py",
+  "tools": [
+    {
+      "name": "lire",
+      "description": "Read the text currently in the clipboard of the Mac connected to the KVM by USB (pbpaste).",
+      "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false}
+    },
+    {
+      "name": "ecrire",
+      "description": "Put text into the clipboard of the Mac connected to the KVM by USB (pbcopy). Replaces what was there.",
+      "inputSchema": {"type": "object", "properties": {"text": {"type": "string", "maxLength": 100000}}, "required": ["text"], "additionalProperties": false}
+    }
+  ]
+}
