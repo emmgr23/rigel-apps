@@ -1,14 +1,18 @@
 {
   "app_id": "dev.rigel.boutons",
-  "name": "Shortcuts",
+  "name": "Macros",
   "creator": "Rigel",
   "create_time": "2026-12-02",
-  "version": "0.1.0",
-  "desc": "Six macOS shortcuts on the touchscreen: Spotlight, app switcher, Mission Control, screenshot, lock screen, force quit.",
+  "version": "0.2.0",
+  "desc": "Your macros from Settings, Automations as buttons on the KVM touchscreen; a tap plays one on the computer, even in the BIOS. Six macOS shortcuts until you save your own.",
   "category": "tools",
   "rigel": {
     "min_rigel": "0.3.0",
-    "types": ["ecran"],
-    "permissions": ["clavier_souris"]
+    "types": [
+      "ecran"
+    ],
+    "permissions": [
+      "clavier_souris"
+    ]
   }
 }

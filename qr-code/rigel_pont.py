@@ -129,6 +129,16 @@ def touches(*noms):
     appel("POST", "/v1/clavier/touches", {"keys": list(noms)})
 
 
+def macros():
+    """Macros enregistrées sur le boîtier (Réglages, Automatisations) :
+    liste de {"id", "name"}."""
+    return appel("GET", "/v1/macros").get("macros", [])
+
+
+def jouer_macro(identifiant):
+    appel("POST", "/v1/macros/run", {"id": identifiant}, delai=60)
+
+
 def accord(question):
     """Demande à la personne devant le boîtier : vrai si elle touche
     Autoriser dans les 30 s. 80 caractères de question au plus."""

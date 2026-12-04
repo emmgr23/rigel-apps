@@ -45,6 +45,7 @@ HOTE = {"ip": "10.47.127.100", "model": "MacBookPro18,2", "name": "MacBook Pro",
 class _Gestion(http.server.BaseHTTPRequestHandler):
     commandes = []
     questions = []
+    macros_jouees = []
     accord_oui = True
 
     def log_message(self, *_):
@@ -90,6 +91,8 @@ class _Gestion(http.server.BaseHTTPRequestHandler):
             self._repondre(200, None, brut=struct.pack("<%dH" % len(px), *px))
         elif self.path == "/v1/ecran/capture":
             self._repondre(200, None, brut=b"\xff\xd8\xff\xe0JPEG")
+        elif self.path == "/v1/macros":
+            self._repondre(200, {"macros": [{"id": "ok", "name": "Valider"}]})
         elif self.path == "/v1/moi":
             self._repondre(200, {"id": "test", "permissions": []})
         else:
@@ -111,6 +114,9 @@ class _Gestion(http.server.BaseHTTPRequestHandler):
         elif self.path == "/v1/accord":
             _Gestion.questions.append(corps.get("question", ""))
             self._repondre(200, {"granted": _Gestion.accord_oui})
+        elif self.path == "/v1/macros/run":
+            _Gestion.macros_jouees.append(corps.get("id", ""))
+            self._repondre(200, {"ok": True})
         elif self.path in ("/v1/journal", "/v1/clavier/touches", "/v1/clavier/taper", "/v1/ecran/ouvrir"):
             self._repondre(200, {"ok": True})
         else:
